@@ -29,16 +29,16 @@ Last packaged on 2026-11-13.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| feat_0000 | float |  | Feature 0 of the MolMap descriptor |
-| feat_0001 | float |  | Feature 1 of the MolMap descriptor |
-| feat_0002 | float |  | Feature 2 of the MolMap descriptor |
-| feat_0003 | float |  | Feature 3 of the MolMap descriptor |
-| feat_0004 | float |  | Feature 4 of the MolMap descriptor |
-| feat_0005 | float |  | Feature 5 of the MolMap descriptor |
-| feat_0006 | float |  | Feature 6 of the MolMap descriptor |
-| feat_0007 | float |  | Feature 7 of the MolMap descriptor |
-| feat_0008 | float |  | Feature 8 of the MolMap descriptor |
-| feat_0009 | float |  | Feature 9 of the MolMap descriptor |
+| feat_0000 | float | high | Descriptor VE1_Dzse (Matrix group) min-max scaled to 0-1 |
+| feat_0001 | float | high | Descriptor SpMAD_DzZ (Matrix group) min-max scaled to 0-1 |
+| feat_0002 | float | high | Descriptor SpMAD_Dzm (Matrix group) min-max scaled to 0-1 |
+| feat_0003 | float | high | Descriptor SpMAD_Dzpe (Matrix group) min-max scaled to 0-1 |
+| feat_0004 | float | high | Descriptor SpMAD_Dzare (Matrix group) min-max scaled to 0-1 |
+| feat_0005 | float | high | Descriptor SpMAD_Dzp (Matrix group) min-max scaled to 0-1 |
+| feat_0006 | float | high | Descriptor SpMAD_Dzv (Matrix group) min-max scaled to 0-1 |
+| feat_0007 | float | high | Descriptor SpMAD_Dzi (Matrix group) min-max scaled to 0-1 |
+| feat_0008 | float | high | Descriptor MAXsssP (Estate group) min-max scaled to 0-1 |
+| feat_0009 | float | high | Descriptor MINsssP (Estate group) min-max scaled to 0-1 |
 
 _10 of 1369 columns are shown_
 ### Source and Deployment
