@@ -21,7 +21,8 @@
       "reason": "The authors published the sampling scripts and the fitted scaling and distance files, not the sampled molecules. The sample is about 8.2 of 96.1 million, drawn from a PubChem download with no recorded date.",
       "evidence": "descriptor_scale and descriptor_cosine configs identical to molmap/config in github.com/shenwanxiang/bidd-molmap (commit 3881d84, 2019-10-10); sample_result.pdf of that commit reads Overall 96117900, Sample 8206960; all 46 non-zero Num* means times 8,206,952 are whole numbers",
       "confidence": "high",
-      "note": "Used for each descriptor's min-max range and variance filter and for the descriptor cosine distances that set the grid (descriptor.mp). 8 molecules fewer in the descriptor statistics than in the sample. The paper's 8,506,205 is a later sample of 110,913,349 compounds."
+      "note": "Used for each descriptor's min-max range and variance filter and for the descriptor cosine distances that set the grid (descriptor.mp). 8 molecules fewer in the descriptor statistics than in the sample. The paper's 8,506,205 is a later sample of 110,913,349 compounds.",
+      "copied_from": "eos59rr"
     }
   ],
   "migration": {
