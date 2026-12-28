@@ -1,0 +1,32 @@
+{
+  "eos_id": "eos6m4j",
+  "slug": "bidd-molmap-desc",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "unreleased",
+  "caveat": "Descriptor scaling and layout come from an unreleased sample of PubChem. The shipped configs, from 2019, fit 8,206,960 molecules drawn from 96.1M, not the paper's 8,506,205.",
+  "licence_note": "No data is stored. The October 2026 record gives NOASSERTION for the PubChem sample (https://www.ncbi.nlm.nih.gov/home/about/policies/, database terms).",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "molmap-pubchem-sample",
+      "status": "unreleased",
+      "dataset_role": "reference-set",
+      "dataset": "MolMap authors' 2019 sample of PubChem (CID-SMILES, download date not recorded), stratified by ECFP4 bit count",
+      "n_compounds": 8206960,
+      "reason_code": "not_released",
+      "reason": "The authors published the sampling scripts and the fitted scaling and distance files, not the sampled molecules. The sample is about 8.2 of 96.1 million, drawn from a PubChem download with no recorded date.",
+      "evidence": "descriptor_scale and descriptor_cosine configs identical to molmap/config in github.com/shenwanxiang/bidd-molmap (commit 3881d84, 2019-10-10); sample_result.pdf of that commit reads Overall 96117900, Sample 8206960; all 46 non-zero Num* means times 8,206,952 are whole numbers",
+      "confidence": "high",
+      "note": "Used for each descriptor's min-max range and variance filter and for the descriptor cosine distances that set the grid (descriptor.mp). 8 molecules fewer in the descriptor statistics than in the sample. The paper's 8,506,205 is a later sample of 110,913,349 compounds."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
